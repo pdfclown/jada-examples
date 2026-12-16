@@ -1,5 +1,7 @@
 # Contributing to Jada Examples
 
+<!-- REUSE-IgnoreStart -->
+
 These guidelines are meant to help you contribute to the project in the most pleasant, hassle-free way: if you have any doubt or suggestion about this documentation, don't hesitate to open an issue.
 
 ## Bug reports
@@ -16,7 +18,7 @@ In case the code in the repository doesn't seem to work as expected, please foll
 
 ## Feature requests
 
-In case the code in the repository lacks a functionality, please follow these guidelines:
+In case the code in the repository lacks a feature, please follow these guidelines:
 
 1. **provide as much detail and context as possible** — this way, the project's developers can fully evaluate whether your request fits with the scope and aims of the project
 2. (optional) **include your solution proposal** — discussing it before you embark in a pull request avoids you waste your time (see next section for further information about pull requests submitted to this project).
@@ -30,7 +32,7 @@ In case you want to contribute improvements to the code in the repository, pleas
 
 1. **set up your fork** — see ["Building"](https://github.com/pdfclown/jada-examples/blob/main/docs/building.md#setup) for step-by-step instructions
 2. in your fork, **create the PR branch** where to commit your changes
-   -  the branch name MUST follow the corresponding [convention](https://github.com/pdfclown/pdfclown-common/blob/main/docs/common/maintenance.md#branches)
+   -  the branch name MUST follow the corresponding [convention](https://github.com/pdfclown/pdfclown-common/blob/main/docs/common/scm.md#branches)
 3. **remain focused in scope** — avoid that your pull request contains unrelated commits
 4. **adhere to the [coding conventions](https://github.com/pdfclown/pdfclown-common/blob/main/docs/common/coding.md)** used throughout the project
 
@@ -52,7 +54,20 @@ In case you want to contribute improvements to the code in the repository, pleas
    ./mvnw clean verify
    ```
 8. **submit your pull request** — see ["Creating a pull request from a fork"](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
-   - the title of your pull request MUST follow the corresponding [convention](https://github.com/pdfclown/pdfclown-common/blob/main/docs/common/maintenance.md#pull-requests)
+   - the title of your pull request MUST follow the corresponding [convention](https://github.com/pdfclown/pdfclown-common/blob/main/docs/common/scm.md#pull-requests)
+
+### AI-assisted contributions
+
+We welcome contributions created with the help of AI coding tools, provided they follow these rules:
+
+- **Human Accountability** — YOU are responsible for ALL the code you submit:
+  - DO submit reviewed and tested AI-generated code ONLY
+- **Copyright Attribution** — copyright attribution belongs solely to human contributors:
+  - DO NOT list AI tools in file copyright headers, licenses, or API documentation
+- **License Compliance** — YOU are responsible for the legal status of what you submit:
+  - DO ensure that AI-generated code introduces NEITHER third-party licenses incompatible with the project's license NOR proprietary code
+- **Disclosure** — be transparent about the nature of your contribution:
+  - DO disclose substantial AI assistance by adding an `Assisted-by: <Tool Name>` trailer to your commit messages
 
 ## License
 
@@ -65,3 +80,5 @@ By contributing to the documentation, you agree to license your contribution und
 This document was inspired by:
 - [Contributing to Bootstrap](https://github.com/twbs/bootstrap/blob/e170268b3c021cdb2eec09df6f4ae6db3664a21a/.github/CONTRIBUTING.md)
 - [Mermaid Contributing Guide](https://github.com/mermaid-js/mermaid/blob/7b167cf3318766b14011ba4636fa90211015a442/packages/mermaid/src/docs/community/contributing.md)
+
+<!-- REUSE-IgnoreEnd -->

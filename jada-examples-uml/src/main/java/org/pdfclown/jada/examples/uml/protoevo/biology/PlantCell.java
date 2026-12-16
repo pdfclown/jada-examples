@@ -37,10 +37,6 @@ public class PlantCell extends EdibleCell {
 
   private float plantGrowth = 0;
 
-  public PlantCell(Tank tank) {
-    this(randomPlantRadius(), tank);
-  }
-
   public PlantCell(float radius, Tank tank) {
     super(radius, Food.Type.Plant, tank);
     setGrowthRate((float) (Settings.minPlantGrowth
@@ -54,6 +50,10 @@ public class PlantCell extends EdibleCell {
         150 + Simulation.RANDOM.nextInt(100),
         10 + Simulation.RANDOM.nextInt(100)));
     plantAttractionFactor = 5e-8f;
+  }
+
+  public PlantCell(Tank tank) {
+    this(randomPlantRadius(), tank);
   }
 
   public int burstMultiplier() {

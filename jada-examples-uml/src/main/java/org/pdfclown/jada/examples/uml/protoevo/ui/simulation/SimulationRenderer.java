@@ -711,26 +711,6 @@ public class SimulationRenderer extends Canvas {
         pointOnScreen(originX + size, originY + size);
   }
 
-  public Vector2 toRenderSpace(Vector2 v) {
-    if (track == null)
-      return v.copy()
-          .scale(1 / simulation.getTank().getRadius())
-          .translate(pan.mul(1 / tankRenderRadius))
-          .scale(tankRenderRadius * zoom)
-          .translate(tankRenderCoords);
-    else {
-      return v.copy()
-          .take(track.getPos())
-          //					.rotate(rotate)
-          .scale(tankRenderRadius * zoom / simulation.getTank().getRadius())
-          .translate(tankRenderCoords);
-    }
-  }
-
-  public int toRenderSpace(float s) {
-    return (int) (zoom * tankRenderRadius * s / simulation.getTank().getRadius());
-  }
-
   public void toggleAA() {
     antiAliasing = !antiAliasing;
   }
@@ -745,6 +725,26 @@ public class SimulationRenderer extends Canvas {
 
   public void toggleUI() {
     showUI = !showUI;
+  }
+
+  public int toRenderSpace(float s) {
+    return (int) (zoom * tankRenderRadius * s / simulation.getTank().getRadius());
+  }
+
+  public Vector2 toRenderSpace(Vector2 v) {
+    if (track == null)
+      return v.copy()
+          .scale(1 / simulation.getTank().getRadius())
+          .translate(pan.mul(1 / tankRenderRadius))
+          .scale(tankRenderRadius * zoom)
+          .translate(tankRenderCoords);
+    else {
+      return v.copy()
+          .take(track.getPos())
+          //					.rotate(rotate)
+          .scale(tankRenderRadius * zoom / simulation.getTank().getRadius())
+          .translate(tankRenderCoords);
+    }
   }
 
   public void track(Cell e) {

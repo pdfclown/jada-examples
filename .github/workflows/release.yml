@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       revision:
-        description: 'Version to release (semver2)'
+        description: '(SemVer2) Version to release'
         type: string
         required: true
       scm_startpoint:
@@ -24,11 +24,11 @@ on:
 
 jobs:
   release:
-    uses: pdfclown/.github/.github/workflows/release.yml@v1
+    uses: pdfclown/.github/.github/workflows/release.yml@v2
     permissions:
       contents: write
     with:
+      repo_title: 'Jada Examples'
       revision: ${{ inputs.revision }}
       scm_startpoint: ${{ inputs.scm_startpoint }}
-      repo_title: 'Jada Examples'
     secrets: inherit

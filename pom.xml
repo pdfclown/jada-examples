@@ -8,7 +8,7 @@
   <parent>
     <groupId>org.pdfclown</groupId>
     <artifactId>pdfclown-common-base</artifactId>
-    <version>0.8.0</version>
+    <version>0.10.0</version>
   </parent>
 
   <artifactId>jada-examples</artifactId>
@@ -16,7 +16,7 @@
   <packaging>pom</packaging>
 
   <name>${project.artifactId}</name>
-  <description>Examples demonstrating functionalities of Jada, an extendable Javadoc doclet.</description>
+  <description>Examples demonstrating the features of Jada, an extendable Javadoc doclet.</description>
   <url>${projectRootUrl}</url>
   <inceptionYear>2025</inceptionYear>
 
@@ -61,10 +61,8 @@
     <!--
       VERSIONS
     -->
-    <!--
-      TIP: Uncomment to set another Jada version.
-    -->
-    <!-- <jada.version>0.1.0</jada.version>-->
+    <!-- TIP: Uncomment to set another Jada version -->
+    <!-- <jada.version>0.5.0</jada.version> -->
   </properties>
 
   <build>

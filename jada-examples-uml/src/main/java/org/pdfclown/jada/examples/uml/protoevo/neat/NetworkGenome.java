@@ -34,26 +34,6 @@ public class NetworkGenome implements Serializable {
     this(0, 0);
   }
 
-  public NetworkGenome(NetworkGenome other) {
-    setProperties(other);
-  }
-
-  public NetworkGenome(NeuronGene[] sensorGenes,
-      NeuronGene[] outputGenes,
-      NeuronGene[] hiddenGenes,
-      SynapseGene[] synapseGenes,
-      Neuron.Activation activation) {
-    this.sensorNeuronGenes = sensorGenes;
-    this.outputNeuronGenes = outputGenes;
-    this.hiddenNeuronGenes = hiddenGenes;
-    this.synapseGenes = synapseGenes;
-    this.defaultActivation = activation;
-
-    nSensors = sensorGenes.length;
-    nOutputs = outputGenes.length;
-    nNeuronGenes = nSensors + nOutputs + hiddenGenes.length;
-  }
-
   public NetworkGenome(int numInputs, int numOutputs) {
     this(numInputs, numOutputs, Neuron.Activation.TANH);
   }
@@ -83,6 +63,26 @@ public class NetworkGenome implements Serializable {
       }
 
     this.defaultActivation = defaultActivation;
+  }
+
+  public NetworkGenome(NetworkGenome other) {
+    setProperties(other);
+  }
+
+  public NetworkGenome(NeuronGene[] sensorGenes,
+      NeuronGene[] outputGenes,
+      NeuronGene[] hiddenGenes,
+      SynapseGene[] synapseGenes,
+      Neuron.Activation activation) {
+    this.sensorNeuronGenes = sensorGenes;
+    this.outputNeuronGenes = outputGenes;
+    this.hiddenNeuronGenes = hiddenGenes;
+    this.synapseGenes = synapseGenes;
+    this.defaultActivation = activation;
+
+    nSensors = sensorGenes.length;
+    nOutputs = outputGenes.length;
+    nNeuronGenes = nSensors + nOutputs + hiddenGenes.length;
   }
 
   public void addOutput(String label) {

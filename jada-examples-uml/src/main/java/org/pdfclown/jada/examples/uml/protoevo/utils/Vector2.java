@@ -117,15 +117,15 @@ public class Vector2 implements Serializable {
     return this;
   }
 
-  public Vector2 set(Vector2 v) {
-    this.x = v.getX();
-    this.y = v.getY();
-    return this;
-  }
-
   public Vector2 set(float x, float y) {
     this.x = x;
     this.y = y;
+    return this;
+  }
+
+  public Vector2 set(Vector2 v) {
+    this.x = v.getX();
+    this.y = v.getY();
     return this;
   }
 
@@ -168,15 +168,15 @@ public class Vector2 implements Serializable {
     return "(" + x + ", " + y + ")";
   }
 
-  public Vector2 translate(Vector2 dv) {
-    x += dv.getX();
-    y += dv.getY();
-    return this;
-  }
-
   public Vector2 translate(float dx, float dy) {
     x += dx;
     y += dy;
+    return this;
+  }
+
+  public Vector2 translate(Vector2 dv) {
+    x += dv.getX();
+    y += dv.getY();
     return this;
   }
 

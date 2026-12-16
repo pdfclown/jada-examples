@@ -148,16 +148,16 @@ public class ProtozoaGenome implements Serializable {
     return getGeneValue(clazz);
   }
 
+  public Gene<?>[] getGenes() {
+    return genes;
+  }
+
   public <T> T getGeneValue(Class<? extends Gene<T>> clazz) {
     for (Gene<?> gene : genes)
       if (clazz.isInstance(gene)) {
         return gene.isDisabled() ? clazz.cast(gene).disabledValue() : clazz.cast(gene).getValue();
       }
     return null;
-  }
-
-  public Gene<?>[] getGenes() {
-    return genes;
   }
 
   public float getGrowthRate() {

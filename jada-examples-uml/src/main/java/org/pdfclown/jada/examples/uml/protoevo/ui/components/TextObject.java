@@ -21,16 +21,6 @@ public class TextObject implements UIComponent {
   private int size, style;
   private Color colour;
 
-  public TextObject(String text, String font, int size, Vector2 position) {
-    pos = position;
-    this.size = size;
-    this.text = text;
-    this.font = font;
-
-    style = Font.PLAIN;
-    colour = Color.WHITE.darker();
-  }
-
   public TextObject(String text, int size) {
     this(text, TextStyle.fontName, size, new Vector2(0f, 0f));
   }
@@ -42,6 +32,16 @@ public class TextObject implements UIComponent {
 
   public TextObject(String text, int size, Vector2 position) {
     this(text, TextStyle.fontName, size, position);
+  }
+
+  public TextObject(String text, String font, int size, Vector2 position) {
+    pos = position;
+    this.size = size;
+    this.text = text;
+    this.font = font;
+
+    style = Font.PLAIN;
+    colour = Color.WHITE.darker();
   }
 
   public Color getColor() {

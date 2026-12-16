@@ -77,11 +77,6 @@ public abstract class Gene<T> implements Serializable {
     value = t;
   }
 
-  @Override
-  public String toString() {
-    return valueString() + ":" + numMutations + ":" + (disabled ? "0" : "1");
-  }
-
   public Gene<T> toggle() {
     Gene<T> newGene = this.createNew(getValue(), numMutations + 1);
     newGene.disabled = !disabled;
@@ -90,6 +85,11 @@ public abstract class Gene<T> implements Serializable {
 
   public void toggleEnabled() {
     disabled = !disabled;
+  }
+
+  @Override
+  public String toString() {
+    return valueString() + ":" + numMutations + ":" + (disabled ? "0" : "1");
   }
 
   public String valueString() {

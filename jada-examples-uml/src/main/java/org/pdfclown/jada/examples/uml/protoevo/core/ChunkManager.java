@@ -118,21 +118,21 @@ public class ChunkManager implements Serializable {
     return getChunk(e.getPos());
   }
 
+  public Chunk getChunk(int chunkID) {
+    return this.chunks[chunkID];
+  }
+
   public Chunk getChunk(Vector2 pos) {
     int chunkID = this.toChunkID(pos.getX(), pos.getY());
     return getChunk(chunkID);
   }
 
-  public Chunk getChunk(int chunkID) {
-    return this.chunks[chunkID];
+  public Chunk[] getChunks() {
+    return chunks;
   }
 
   public float getChunkSize() {
     return chunkSize;
-  }
-
-  public Chunk[] getChunks() {
-    return chunks;
   }
 
   public int getNXChunks() {
