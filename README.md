@@ -40,9 +40,9 @@ See [Documentation](docs/README.md) for further information about this project.
 
 ## License
 
-This project is licensed under **[MIT No Attribution](LICENSE.txt)**.
+This project is licensed under **[MIT No Attribution](LICENSE.txt)** (`MIT-0`).
 
-See [CREDITS](CREDITS.txt) for attributions.
+See [NOTICE](NOTICE.txt) and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.txt) for attributions.
 
 See [REUSE compliance report](https://api.reuse.software/info/github.com/pdfclown/jada-examples) for detailed licensing and copyright information.
 
