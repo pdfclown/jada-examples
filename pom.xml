@@ -63,7 +63,7 @@
       VERSIONS
     -->
     <!-- TIP: Uncomment to set another Jada version -->
-    <!-- <jada.version>0.5.0</jada.version> -->
+    <jada.version>0.5.0</jada.version>
   </properties>
 
   <build>
