@@ -1,8 +1,9 @@
 version = 1
 
-# NOTE: The files covered herein are specified in order of ascending licensing
-# strength (from more permissive to more restrictive) to ensure stronger
-# licenses win in case of overlapping path filters.
+#
+# NOTE: Annotation order matters: if the file sets matched by multiple
+# annotations overlap, the later annotation takes precedence.
+#
 
 # Source code and configuration.
 [[annotations]]
