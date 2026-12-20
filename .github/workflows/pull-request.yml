@@ -21,6 +21,8 @@ jobs:
       scopes: |
         basic
         biblio
+        deps
+        deps-dev
         docreuse
         include
         script
