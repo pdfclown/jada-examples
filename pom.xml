@@ -53,6 +53,7 @@
     <!--
       OVERRIDDEN PROPERTIES
     -->
+    <build.jdk>21</build.jdk>
     <projectUrlBasePath>github.com/pdfclown/jada-examples</projectUrlBasePath>
 
     <!--
