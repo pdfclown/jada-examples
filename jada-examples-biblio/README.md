@@ -2,7 +2,7 @@
 
 # Bibliography extension example
 
-*Demonstrates how to use [JadaBiblio](https://javadoc.io/doc/org.pdfclown/jada-biblio/0.5.0/), a Jada doclet extension for bibliography rendering in Javadoc*
+*Demonstrates how to use [JadaBiblio](https://javadoc.io/doc/org.pdfclown/jada-biblio/0.6.0/), a Jada doclet extension for bibliography rendering in Javadoc*
 
 Please note that the bibliographic entries come from multiple sources:
 

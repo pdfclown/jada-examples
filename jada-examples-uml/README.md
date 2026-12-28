@@ -2,7 +2,7 @@
 
 # UML extension example
 
-*Demonstrates [JadaUML](https://javadoc.io/doc/org.pdfclown/jada-uml/0.5.0/), a Jada doclet extension for UML diagrams rendering in Javadoc*
+*Demonstrates [JadaUML](https://javadoc.io/doc/org.pdfclown/jada-uml/0.6.0/), a Jada doclet extension for UML diagrams rendering in Javadoc*
 
 As a real-world example, this module embeds the source code of
 [Evolving-Protozoa](https://github.com/DylanCope/Evolving-Protozoa), a mesmerizing
