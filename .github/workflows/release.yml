@@ -1,12 +1,13 @@
 #
-# On demand, publishes the provided release version to GitHub Release.
+# On demand, creates the provided release version.
 #
 # Maintainers' post-activities:
 # 1. the RELEASE BRANCH is automatically created to include release preparation commits: verify and
 #    merge it to `main`, and finally discard it.
-# 2. the GITHUB RELEASE is created as draft: verify and publish it.
 #
-# NOTE: No release component is published, as this project is internal.
+# NOTE: Since this project is internal:
+# - no artifact is published
+# - no GitHub Release draft is created
 #
 name: Release
 
@@ -31,4 +32,5 @@ jobs:
       repo_title: 'Jada Examples'
       revision: ${{ inputs.revision }}
       scm_startpoint: ${{ inputs.scm_startpoint }}
+      github_release: false
     secrets: inherit
